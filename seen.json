@@ -72,6 +72,21 @@
     "title": "4 Zimmer Wohnung in Köln Stammheim  mit Blick auf den Rhein!",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-01030-004-038"
   },
+  "1900-01191-006-036": {
+    "address": "Münsterer Str. 34, 51063 Köln Mülheim",
+    "area": "51,63 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Fenster, Wanne",
+      "Balkon"
+    ],
+    "first_seen": "2026-11-30T16:02Z",
+    "gone_since": null,
+    "rent": "798,40 €",
+    "rooms": "2",
+    "title": "gemütliche 2-Zimmerwohnung in Mülheim",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-01191-006-036"
+  },
   "1900-01194-002-012": {
     "address": "Dünnwalder Str. 41B, 51063 Köln Mülheim",
     "area": "52,51 m²",
@@ -222,6 +237,22 @@
     "rooms": "1",
     "title": "NUR mit 50m²-WBS!!!! 1-Raum-Erdgeschosswohnung",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-01708-002-015"
+  },
+  "1900-01708-002-019": {
+    "address": "Mülheimer Freiheit 152, 51063 Köln Mülheim",
+    "area": "42,26 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-11-30T16:02Z",
+    "gone_since": null,
+    "rent": "395,20 €",
+    "rooms": "1",
+    "title": "NUR MIT 50m²-WBS!!!! Schöne Wohnung in Mülheim",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-01708-002-019"
   },
   "1900-01776-006-097": {
     "address": "Bertha-Sander-Str. 35, 50829 Köln Ossendorf",

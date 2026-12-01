@@ -4174,6 +4174,22 @@
     "title": "WBS A erforderlich: Wohnen in Kalk",
     "url": "https://www.gag-koeln.de/immobiliensuche/8110-00214-002-014"
   },
+  "8110-00220-010-103": {
+    "address": "Nachtigallenstr. 24, 51147 Köln Wahn",
+    "area": "70,71 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Wanne",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-01T10:01Z",
+    "gone_since": null,
+    "rent": "718,90 €",
+    "rooms": "3",
+    "title": "WBS A - 80 m² erforderlich! Schöne 3-Zimmer-Masionette-Wohnung in Porz!",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8110-00220-010-103"
+  },
   "8110-00220-011-123": {
     "address": "Nachtigallenstr. 26, 51147 Köln Wahn",
     "area": "51,03 m²",

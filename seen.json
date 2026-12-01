@@ -727,7 +727,7 @@
       "Fernwärme"
     ],
     "first_seen": "2026-10-14T07:02Z",
-    "gone_since": "2026-11-30T14:02Z",
+    "gone_since": null,
     "rent": "1.210,80 €",
     "rooms": "3",
     "title": "Helle Dachgeschosswohnung in Köln-Buchforst!",
@@ -2624,6 +2624,22 @@
     "rooms": "3",
     "title": "3 Zimmer-Wohnung in Vingst Veedel (Frei finanziert)",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-07605-020-141"
+  },
+  "1900-07605-021-147": {
+    "address": "Thorwaldsenstr. 16, 51103 Köln Vingst",
+    "area": "56,58 m²",
+    "facilities": [
+      "Keller",
+      "Bad",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-01T07:02Z",
+    "gone_since": null,
+    "rent": "883,80 €",
+    "rooms": "2",
+    "title": "2 Zimmer-Wohnung in Vingst Veedel (Frei finanziert)",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-07605-021-147"
   },
   "1900-07605-022-158": {
     "address": "Thorwaldsenstr. 18, 51103 Köln Vingst",

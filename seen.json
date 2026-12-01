@@ -3184,7 +3184,7 @@
       "Fußbodenheizung"
     ],
     "first_seen": "2026-10-29T11:05Z",
-    "gone_since": null,
+    "gone_since": "2026-12-01T15:02Z",
     "rent": "823,20 €",
     "rooms": "2",
     "title": "Min. WBS B - 65 m² erforderlich! Schöne 2-Zimmer-Wohnung in Köln Porz!",
@@ -4762,6 +4762,25 @@
     "title": "WBS A - 65 m²! Schöne 2-Zimmer-Wohnung in Porz!",
     "url": "https://www.gag-koeln.de/immobiliensuche/8110-00480-002-026"
   },
+  "8110-00480-008-086": {
+    "address": "Memeler Straße 8, 51145 Köln Urbach",
+    "area": "84,82 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche, Wanne",
+      "Barrierefrei",
+      "Garten/ -mitbenutzung",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-01T15:02Z",
+    "gone_since": null,
+    "rent": "1.191,00 €",
+    "rooms": "3",
+    "title": "Schicke 3-Zimmer-Wohnung mit Balkon in Köln-Porz!",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8110-00480-008-086"
+  },
   "8110-00480-008-093": {
     "address": "Memeler Straße 8, 51145 Köln Urbach",
     "area": "60,16 m²",
@@ -4859,6 +4878,22 @@
     "title": "Schöne DG Wohnung in Buchforst *MIT WBS*",
     "url": "https://www.gag-koeln.de/immobiliensuche/8110-00841-004-039"
   },
+  "8110-00843-001-001": {
+    "address": "Poststr. 30, 51143 Köln Porz",
+    "area": "80,70 m²",
+    "facilities": [
+      "Bad mit Wanne",
+      "Gäste-WC",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-01T15:02Z",
+    "gone_since": null,
+    "rent": "1.047,80 €",
+    "rooms": "3",
+    "title": "Schöne 3-Zimmer-Wohnung in Porz!",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8110-00843-001-001"
+  },
   "8110-00843-001-004": {
     "address": "Poststr. 30, 51143 Köln Porz",
     "area": "97,01 m²",
@@ -4943,6 +4978,25 @@
     "rooms": "2",
     "title": "Ruhig gelegene Neubauwohnung in Kalk",
     "url": "https://www.gag-koeln.de/immobiliensuche/8110-00847-003-021"
+  },
+  "8110-00999-004-035": {
+    "address": "Am Bahnhof 8, 51147 Köln Wahn",
+    "area": "43,19 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Barrierefrei",
+      "Garten/ -mitbenutzung",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-01T15:02Z",
+    "gone_since": null,
+    "rent": "492,00 €",
+    "rooms": "1",
+    "title": "Nur mit WBS - A über 50 m²! Schönes Apartment in Porz-Wahn!",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8110-00999-004-035"
   },
   "8280-06690-004-305": {
     "address": "Florenzer Str. 20, 50765 Köln Chorweiler",
@@ -5177,7 +5231,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-01T12:01Z",
-    "gone_since": null,
+    "gone_since": "2026-12-01T15:02Z",
     "rent": "1.075,10 €",
     "rooms": "4",
     "title": "Kürzlich modernisierte öffentlich geförderte 4-Zimmer-Wohnung mit Balkon (WBS A bis 95 qm)",

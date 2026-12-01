@@ -3024,7 +3024,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-01T08:02Z",
-    "gone_since": null,
+    "gone_since": "2026-12-01T12:01Z",
     "rent": "541,30 €",
     "rooms": "1",
     "title": "Ausschließlich für Studenten",
@@ -5164,6 +5164,24 @@
     "rooms": "1",
     "title": "Charmante kürzlich modernisierte öffentlich geförderte 1 Zimmer-Wohnung",
     "url": "https://www.gag-koeln.de/immobiliensuche/8280-06691-009-303"
+  },
+  "8280-06691-013-473": {
+    "address": "Stockholmer Allee 27, 50765 Köln Chorweiler",
+    "area": "97,47 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Wanne",
+      "Gäste-WC",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-01T12:01Z",
+    "gone_since": null,
+    "rent": "1.075,10 €",
+    "rooms": "4",
+    "title": "Kürzlich modernisierte öffentlich geförderte 4-Zimmer-Wohnung mit Balkon (WBS A bis 95 qm)",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8280-06691-013-473"
   },
   "8280-06692-001-078": {
     "address": "Osloer Str. 3, 50765 Köln Chorweiler",

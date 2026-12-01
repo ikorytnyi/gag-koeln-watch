@@ -5237,6 +5237,21 @@
     "title": "Kürzlich modernisierte öffentlich geförderte 4-Zimmer-Wohnung mit Balkon (WBS A bis 95 qm)",
     "url": "https://www.gag-koeln.de/immobiliensuche/8280-06691-013-473"
   },
+  "8280-06692-001-072": {
+    "address": "Osloer Str. 3, 50765 Köln Chorweiler",
+    "area": "60,02 m²",
+    "facilities": [
+      "Bad",
+      "Personenaufzug",
+      "Fernwärme"
+    ],
+    "first_seen": "2026-12-01T16:01Z",
+    "gone_since": null,
+    "rent": "756,20 €",
+    "rooms": "2",
+    "title": "Modernisierte 2-Zimmerwohnung mit WBS A",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8280-06692-001-072"
+  },
   "8280-06692-001-078": {
     "address": "Osloer Str. 3, 50765 Köln Chorweiler",
     "area": "83,72 m²",
@@ -5253,6 +5268,21 @@
     "rooms": "3",
     "title": "Modernisierte 3-Zimmerwohnung mit WBS A",
     "url": "https://www.gag-koeln.de/immobiliensuche/8280-06692-001-078"
+  },
+  "8280-06692-001-110": {
+    "address": "Osloer Str. 3, 50765 Köln Chorweiler",
+    "area": "40,16 m²",
+    "facilities": [
+      "Bad",
+      "Personenaufzug",
+      "Fernwärme"
+    ],
+    "first_seen": "2026-12-01T16:01Z",
+    "gone_since": null,
+    "rent": "581,20 €",
+    "rooms": "1",
+    "title": "Modernisierte 1-Zimmerwohnung mit WBS A",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8280-06692-001-110"
   },
   "8280-06692-002-170": {
     "address": "Osloer Str. 5, 50765 Köln Chorweiler",

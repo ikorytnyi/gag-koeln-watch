@@ -254,6 +254,25 @@
     "title": "NUR MIT 50m²-WBS!!!! Schöne Wohnung in Mülheim",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-01708-002-019"
   },
+  "1900-01776-001-004": {
+    "address": "Bertha-Sander-Str. 25, 50829 Köln Ossendorf",
+    "area": "58,85 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Barrierefrei",
+      "Garten/ -mitbenutzung",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-02T13:02Z",
+    "gone_since": null,
+    "rent": "1.028,00 €",
+    "rooms": "2",
+    "title": "Schöne zwei-Zimmerwohnung am Butzweilerhof zu vermieten",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-01776-001-004"
+  },
   "1900-01776-006-097": {
     "address": "Bertha-Sander-Str. 35, 50829 Köln Ossendorf",
     "area": "58,65 m²",
@@ -4992,7 +5011,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-01T15:02Z",
-    "gone_since": null,
+    "gone_since": "2026-12-02T13:02Z",
     "rent": "492,00 €",
     "rooms": "1",
     "title": "Nur mit WBS - A über 50 m²! Schönes Apartment in Porz-Wahn!",

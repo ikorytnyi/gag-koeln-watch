@@ -701,7 +701,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-03T11:02Z",
-    "gone_since": null,
+    "gone_since": "2026-12-03T13:02Z",
     "rent": "832,60 €",
     "rooms": "2",
     "title": "Helle 2 Zi. Dachgeschosswohnung mit Balkon und besonderem Charme!",
@@ -1901,6 +1901,22 @@
     "title": "Großzügig geschnittene helle 3 Zimmer Wohnung , 77,46 qm in der 7. Etage in 50737 Köln-Longerich",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-04307-003-074"
   },
+  "1900-04687-001-008": {
+    "address": "Schiefersburger Weg 99, 50739 Köln Bilderstöckchen",
+    "area": "64,00 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-03T13:02Z",
+    "gone_since": null,
+    "rent": "927,80 €",
+    "rooms": "3",
+    "title": "3-Zimmerwohnung im Schiefersburger Weg",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-04687-001-008"
+  },
   "1900-04810-008-077": {
     "address": "Margarete-Humbach-Str. 7, 50737 Köln Weidenpesch",
     "area": "57,34 m²",
@@ -2552,7 +2568,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-03T12:02Z",
-    "gone_since": null,
+    "gone_since": "2026-12-03T13:02Z",
     "rent": "964,10 €",
     "rooms": "3",
     "title": "Charmante 3-Zimmer-Wohnung im Herzen von Vingst, bietet vieles für ein komfortables Wohnen!",
@@ -2864,7 +2880,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-03T12:02Z",
-    "gone_since": null,
+    "gone_since": "2026-12-03T13:02Z",
     "rent": "802,70 €",
     "rooms": "2",
     "title": "Charmante barrierefreie 2-Zimmer-Wohnung in Vingst, bietet vieles für ein komfortables Wohnen!",
@@ -2941,7 +2957,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-02T14:02Z",
-    "gone_since": "2026-12-02T15:02Z",
+    "gone_since": null,
     "rent": "689,60 €",
     "rooms": "2",
     "title": "2 Zimmer-Wohnung in Vingst Veedel (WBS A)",

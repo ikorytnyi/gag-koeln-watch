@@ -1911,7 +1911,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-03T13:02Z",
-    "gone_since": null,
+    "gone_since": "2026-12-03T14:02Z",
     "rent": "927,80 €",
     "rooms": "3",
     "title": "3-Zimmerwohnung im Schiefersburger Weg",
@@ -3957,6 +3957,22 @@
     "rooms": "3",
     "title": "Gemütliche Dreizimmerwohnung in Köln Niehl",
     "url": "https://www.gag-koeln.de/immobiliensuche/8110-00105-002-031"
+  },
+  "8110-00110-001-020": {
+    "address": "Görlinger-Zentrum 9, 50829 Köln Bocklemünd/Mengenich",
+    "area": "85,00 m²",
+    "facilities": [
+      "Keller",
+      "Bad",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-03T14:02Z",
+    "gone_since": null,
+    "rent": "1.037,00 €",
+    "rooms": "4",
+    "title": "4- Zimmer Wohnung im Görlinger -Zentrum 9",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8110-00110-001-020"
   },
   "8110-00110-001-079": {
     "address": "Görlinger-Zentrum 9, 50829 Köln Bocklemünd/Mengenich",

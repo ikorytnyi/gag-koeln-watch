@@ -2542,6 +2542,22 @@
     "title": "Moderne 2-Zimmer-Wohnung im Neubau SechtM mit Loggia - Nur mit WBS A!",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-07571-005-191"
   },
+  "1900-07599-028-202": {
+    "address": "Kuthstr. 102, 51107 Köln Vingst",
+    "area": "65,99 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Wanne",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-03T12:02Z",
+    "gone_since": null,
+    "rent": "964,10 €",
+    "rooms": "3",
+    "title": "Charmante 3-Zimmer-Wohnung im Herzen von Vingst, bietet vieles für ein komfortables Wohnen!",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-07599-028-202"
+  },
   "1900-07599-038-261": {
     "address": "Sibeliusstr. 19, 51107 Köln Vingst",
     "area": "61,28 m²",
@@ -2835,6 +2851,24 @@
     "rooms": "1",
     "title": "Attraktive Dachgeschosswohnung in Köln Höhenhaus- nur mit Wohnberechtigungsschein!",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-07870-013-061"
+  },
+  "1900-07878-003-040": {
+    "address": "Sibeliusstr. 2, 51107 Köln Vingst",
+    "area": "53,60 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Barrierefrei",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-03T12:02Z",
+    "gone_since": null,
+    "rent": "802,70 €",
+    "rooms": "2",
+    "title": "Charmante barrierefreie 2-Zimmer-Wohnung in Vingst, bietet vieles für ein komfortables Wohnen!",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-07878-003-040"
   },
   "1900-07906-005-049": {
     "address": "Nobelstr. 52, 51107 Köln Vingst",

@@ -957,6 +957,24 @@
     "title": "Ausschließlich für STUDENTEN",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-02260-005-073"
   },
+  "1900-02260-006-105": {
+    "address": "Robertstr. 21, 51105 Köln Kalk",
+    "area": "35,56 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Barrierefrei",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-08T10:01Z",
+    "gone_since": null,
+    "rent": "631,96 €",
+    "rooms": "1",
+    "title": "Ausschließlich für Studenten",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-02260-006-105"
+  },
   "1900-02260-006-129": {
     "address": "Robertstr. 21, 51105 Köln Kalk",
     "area": "35,56 m²",

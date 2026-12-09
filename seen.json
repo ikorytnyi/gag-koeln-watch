@@ -2687,6 +2687,20 @@
     "title": "Charmante 2-Zimmer-Wohnung im Herzen von Vingst, bietet vieles für ein komfortables Wohnen!",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-07599-072-477"
   },
+  "1900-07601-010-075": {
+    "address": "Waldstr. 33, 51107 Köln Vingst",
+    "area": "62,88 m²",
+    "facilities": [
+      "Keller",
+      "Bad"
+    ],
+    "first_seen": "2026-12-09T14:01Z",
+    "gone_since": null,
+    "rent": "989,40 €",
+    "rooms": "2",
+    "title": "2 Zimmer-Wohnung in Köln Vingst",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-07601-010-075"
+  },
   "1900-07603-040-270": {
     "address": "Thorwaldsenstr. 23, 51103 Köln Vingst",
     "area": "56,50 m²",
@@ -2901,6 +2915,24 @@
     "rooms": "2",
     "title": "2 Zimmer-Wohnung in Köln Vingst",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-07609-006-040"
+  },
+  "1900-07616-003-023": {
+    "address": "Waldstraße 71, 51107 Köln Vingst",
+    "area": "57,34 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Barrierefrei",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-09T14:01Z",
+    "gone_since": null,
+    "rent": "647,60 €",
+    "rooms": "2",
+    "title": "2 Zimmer-Wohnung in Köln Vingst / NUR MIT WBS",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-07616-003-023"
   },
   "1900-07681-011-090": {
     "address": "Homarstr. 78, 51107 Köln Vingst",

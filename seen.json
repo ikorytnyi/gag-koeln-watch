@@ -1971,6 +1971,37 @@
     "title": "Großzügig geschnittene helle 3 Zimmer Wohnung , 77,46 qm in der 7. Etage in 50737 Köln-Longerich",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-04307-003-074"
   },
+  "1900-04409-003-030": {
+    "address": "Marienberger Weg 45, 50767 Köln Lindweiler",
+    "area": "76,00 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Wanne",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-09T17:01Z",
+    "gone_since": null,
+    "rent": "1.075,20 €",
+    "rooms": "3",
+    "title": "Schöne 3-Zimmerwohnung mit Balkon mit Wohnberechtigungsschein",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-04409-003-030"
+  },
+  "1900-04410-007-062": {
+    "address": "Marienberger Weg 64, 50767 Köln Lindweiler",
+    "area": "94,00 m²",
+    "facilities": [
+      "Keller",
+      "Bad",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-09T17:01Z",
+    "gone_since": null,
+    "rent": "1.322,20 €",
+    "rooms": "4",
+    "title": "Schöne 4-Zimmerwohnung in Lindweiler mit WBS im 4. OG ohne Aufzug",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-04410-007-062"
+  },
   "1900-04687-001-008": {
     "address": "Schiefersburger Weg 99, 50739 Köln Bilderstöckchen",
     "area": "64,00 m²",

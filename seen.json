@@ -327,6 +327,43 @@
     "title": "Nur mit WBS-A bis 80qm! Schöne Dreizimmerwohnung am Butzweilerhof zu vermieten.",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-01778-002-018"
   },
+  "1900-01781-001-014": {
+    "address": "Bertha-Sander-Str. 17, 50829 Köln Ossendorf",
+    "area": "45,89 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Barrierefrei",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-09T13:01Z",
+    "gone_since": null,
+    "rent": "794,40 €",
+    "rooms": "1",
+    "title": "Gepflegte Einzimmerwohnung in Ossendorf",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-01781-001-014"
+  },
+  "1900-01781-001-023": {
+    "address": "Bertha-Sander-Str. 17, 50829 Köln Ossendorf",
+    "area": "116,64 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche, Wanne",
+      "Barrierefrei",
+      "Gäste-WC",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-09T13:01Z",
+    "gone_since": null,
+    "rent": "1.911,30 €",
+    "rooms": "5",
+    "title": "Großzügige Fünfzimmerwohnung mit tollem Balkon",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-01781-001-023"
+  },
   "1900-01782-001-009": {
     "address": "Bertha-Sander-Str. 6, 50829 Köln Ossendorf",
     "area": "66,93 m²",
@@ -2859,7 +2896,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-09T12:01Z",
-    "gone_since": null,
+    "gone_since": "2026-12-09T13:01Z",
     "rent": "792,40 €",
     "rooms": "2",
     "title": "2 Zimmer-Wohnung in Köln Vingst",

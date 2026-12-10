@@ -358,7 +358,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-09T13:01Z",
-    "gone_since": null,
+    "gone_since": "2026-12-10T12:01Z",
     "rent": "1.911,30 €",
     "rooms": "5",
     "title": "Großzügige Fünfzimmerwohnung mit tollem Balkon",
@@ -1981,7 +1981,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-09T17:01Z",
-    "gone_since": null,
+    "gone_since": "2026-12-10T12:01Z",
     "rent": "1.075,20 €",
     "rooms": "3",
     "title": "Schöne 3-Zimmerwohnung mit Balkon mit Wohnberechtigungsschein",
@@ -1996,7 +1996,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-09T17:01Z",
-    "gone_since": null,
+    "gone_since": "2026-12-10T12:01Z",
     "rent": "1.322,20 €",
     "rooms": "4",
     "title": "Schöne 4-Zimmerwohnung in Lindweiler mit WBS im 4. OG ohne Aufzug",
@@ -2984,6 +2984,23 @@
     "title": "2-Zimmer Seniorenwohnung / NUR MIT WBS ab 60 Jahren",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-07681-011-090"
   },
+  "1900-07699-002-016": {
+    "address": "Kuthstr. 86, 51107 Köln Vingst",
+    "area": "91,95 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche, Wanne",
+      "Gäste-WC",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-10T12:01Z",
+    "gone_since": null,
+    "rent": "1.188,10 €",
+    "rooms": "4",
+    "title": "Charmante 4-Zimmer-Wohnung im Herzen von Vingst, bietet vieles für ein komfortables Wohnen!",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-07699-002-016"
+  },
   "1900-07868-011-085": {
     "address": "Lautenthaler Weg 1, 51061 Köln Höhenhaus",
     "area": "60,95 m²",
@@ -3050,6 +3067,22 @@
     "rooms": "2",
     "title": "2 Zimmer-Wohnung in Vingst Veedel (WBS A)",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-07906-005-049"
+  },
+  "1900-07907-002-016": {
+    "address": "Kuthstr. 80, 51107 Köln Vingst",
+    "area": "61,90 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-10T12:01Z",
+    "gone_since": null,
+    "rent": "625,70 €",
+    "rooms": "2",
+    "title": "!WBS (A) 65m²! erforderlich - Charmante 2-Zimmer-Wohnung mit Balkon im Herzen von Vingst",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-07907-002-016"
   },
   "1900-07909-001-005": {
     "address": "Ibsenstr. 2, 51107 Köln Vingst",

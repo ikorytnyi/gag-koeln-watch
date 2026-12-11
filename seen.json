@@ -1110,6 +1110,19 @@
     "title": "Zwei-Zimmer-Wohnung im Dachgeschoss mit Balkon",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-02780-011-085"
   },
+  "1900-02780-012-093": {
+    "address": "Wezelostr. 38, 50765 Köln Volkhoven/Weiler",
+    "area": "81,60 m²",
+    "facilities": [
+      "Bad"
+    ],
+    "first_seen": "2026-12-11T08:01Z",
+    "gone_since": null,
+    "rent": "1.197,30 €",
+    "rooms": "3",
+    "title": "Drei-Zimmer-Wohnung mit Balkon",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-02780-012-093"
+  },
   "1900-02780-013-107": {
     "address": "Wezelostr. 40, 50765 Köln Volkhoven/Weiler",
     "area": "64,19 m²",
@@ -1282,6 +1295,21 @@
     "rooms": "3",
     "title": "Drei-Zimmer-Wohnung mit Loggia",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-02794-004-041"
+  },
+  "1900-02807-005-033": {
+    "address": "Kreuzblumenweg 29, 50765 Köln Volkhoven/Weiler",
+    "area": "71,94 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Fenster, Wanne",
+      "Balkon"
+    ],
+    "first_seen": "2026-12-11T08:01Z",
+    "gone_since": null,
+    "rent": "753,60 €",
+    "rooms": "3",
+    "title": "Drei-Zimmer-Wohnung mit WBS",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-02807-005-033"
   },
   "1900-03149-001-003": {
     "address": "Weimarer Str. 32, 51103 Köln Höhenberg",

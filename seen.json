@@ -2030,7 +2030,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-10T13:01Z",
-    "gone_since": null,
+    "gone_since": "2026-12-11T07:01Z",
     "rent": "361,20 €",
     "rooms": "1",
     "title": "Seniorenapartment mit WBS A!!! Ab 60 Jahren!!! in Niehl",
@@ -3712,6 +3712,24 @@
     "title": "Senioren aufgepasst! Mit WBS A über 60 Jahre",
     "url": "https://www.gag-koeln.de/immobiliensuche/8110-00020-003-214"
   },
+  "8110-00020-003-216": {
+    "address": "Tollerstr. 1, 50829 Köln Bocklemünd/Mengenich",
+    "area": "37,00 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche",
+      "Seniorengerecht",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-11T07:01Z",
+    "gone_since": null,
+    "rent": "483,62 €",
+    "rooms": "1",
+    "title": "1-Zimmer-Seniorenwohnung für Personen ab 60 Jahren – Vermietung nur mit WBS A",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8110-00020-003-216"
+  },
   "8110-00021-001-077": {
     "address": "Schiefersburger Weg 54, 50739 Köln Bilderstöckchen",
     "area": "55,00 m²",
@@ -4189,6 +4207,23 @@
     "rooms": "4",
     "title": "4-Zimmer Wohnung in Bocklemünd - Görlinger-Zentrum",
     "url": "https://www.gag-koeln.de/immobiliensuche/8110-00110-001-079"
+  },
+  "8110-00110-001-082": {
+    "address": "Görlinger-Zentrum 9, 50829 Köln Bocklemünd/Mengenich",
+    "area": "85,00 m²",
+    "facilities": [
+      "Bad mit Wanne",
+      "Gäste-WC",
+      "Balkon",
+      "Personenaufzug",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-11T07:01Z",
+    "gone_since": null,
+    "rent": "1.037,00 €",
+    "rooms": "4",
+    "title": "4-Zimmer Wohnung Görlinger-Zentrum 9, 50829 Köln",
+    "url": "https://www.gag-koeln.de/immobiliensuche/8110-00110-001-082"
   },
   "8110-00111-001-028": {
     "address": "Görlinger-Zentrum 3, 50829 Köln Bocklemünd/Mengenich",

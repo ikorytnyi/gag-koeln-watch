@@ -81,7 +81,7 @@
       "Balkon"
     ],
     "first_seen": "2026-11-30T16:02Z",
-    "gone_since": "2026-11-30T17:02Z",
+    "gone_since": null,
     "rent": "798,40 €",
     "rooms": "2",
     "title": "gemütliche 2-Zimmerwohnung in Mülheim",
@@ -3752,7 +3752,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-11T07:01Z",
-    "gone_since": null,
+    "gone_since": "2026-12-14T14:01Z",
     "rent": "483,62 €",
     "rooms": "1",
     "title": "1-Zimmer-Seniorenwohnung für Personen ab 60 Jahren – Vermietung nur mit WBS A",

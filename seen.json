@@ -2584,6 +2584,19 @@
     "title": "3-Zimmerwohnung in Chorweiler Nord",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-06707-003-033"
   },
+  "1900-06740-006-049": {
+    "address": "Michelsbergstr. 30, 50765 Köln Blumenberg",
+    "area": "81,75 m²",
+    "facilities": [
+      "Bad"
+    ],
+    "first_seen": "2026-12-17T13:01Z",
+    "gone_since": null,
+    "rent": "861,50 €",
+    "rooms": "3",
+    "title": "3-Zimmer-Wohnung in Blumenberg - mit WBS A",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-06740-006-049"
+  },
   "1900-06740-014-117": {
     "address": "Schneebergstr. 76, 50765 Köln Blumenberg",
     "area": "80,51 m²",

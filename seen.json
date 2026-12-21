@@ -881,7 +881,7 @@
       "Zentralheizung"
     ],
     "first_seen": "2026-12-21T10:01Z",
-    "gone_since": null,
+    "gone_since": "2026-12-21T14:01Z",
     "rent": "946,70 €",
     "rooms": "3",
     "title": "Helle 3 Zimmer Wohnung mit Balkon!",
@@ -1837,6 +1837,22 @@
     "rooms": "1",
     "title": "1 Zimmer Gartenwohnung 48,70 qm in der Naumannsiedlung",
     "url": "https://www.gag-koeln.de/immobiliensuche/1900-04250-005-041"
+  },
+  "1900-04250-005-047": {
+    "address": "Ehrenbergstr. 9, 50735 Köln Riehl",
+    "area": "67,84 m²",
+    "facilities": [
+      "Keller",
+      "Bad mit Dusche, Fenster",
+      "Balkon",
+      "Zentralheizung"
+    ],
+    "first_seen": "2026-12-21T14:01Z",
+    "gone_since": null,
+    "rent": "1.029,30 €",
+    "rooms": "2",
+    "title": "Geräumige 2 Zimmer Wohnung  in der Naumannsiedlung in 50735 Köln",
+    "url": "https://www.gag-koeln.de/immobiliensuche/1900-04250-005-047"
   },
   "1900-04250-009-093": {
     "address": "Goldfußstr. 4, 50735 Köln Riehl",
